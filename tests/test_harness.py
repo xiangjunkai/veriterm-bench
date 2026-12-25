@@ -8,13 +8,15 @@ from veriterm.spec import audit_task_isolation, discover_tasks, load_task
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 
-def test_discover_all_four_tasks():
+def test_discover_all_six_tasks():
     specs = discover_tasks(REPO_ROOT)
     ids = [s.task_id for s in specs]
     assert ids == [
+        "agent-skill-registry-hardening",
         "dns-wire-parser-hardening",
         "event-ingestor-watermark",
         "ode-stiff-reactor-calibration",
+        "scanned-table-structure-recovery",
         "timeseries-wal-recovery",
     ]
 

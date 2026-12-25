@@ -41,3 +41,11 @@ Benchmarks for autonomous coding agents frequently suffer from reward hacking wh
 - **Hop counter without backward-offset invariant or output-length cap**: Limiting pointer hops to 32 stops infinite loops, but still permits decompression length amplification (>253 bytes) into fixed stack buffers unless cumulative decoded name length is checked before every label copy.
 - **Missing dot boundary in bailiwick suffix checks**: Using `strcmp(owner + olen - zlen, zone) == 0` without verifying `owner[olen - zlen - 1] == '.'` allows `fake-test.net` to poison `test.net`.
 - **Non-atomic packet rejection**: Appending Answer (`AN`) records directly to output before validating Authority (`NS`) and Additional (`AR`) records leaks partial records from truncated packets.
+
+### `scanned-table-structure-recovery`
+- **Deskewing the raster image without rotating raw OCR bounding boxes**: Rotating the binary grid by `correction_deg` while matching unrotated OCR token coordinates shifts corner cells across grid boundaries on scans tilted beyond `2.5` degrees.
+- **Naive `(y, x)` lexicographical token sorting**: Sub-pixel OCR baseline jitter (`1-2 px`) causes words later on the same horizontal line to have slightly smaller `y_center` values, inverting `"FY2026 Forecast"` into `"Forecast FY2026"` unless tokens are clustered into baseline bands first.
+
+### `agent-skill-registry-hardening`
+- **Regex-only script scanning**: Line-oriented regexes miss `from urllib.request import urlopen as _u`, `import os as _o; _o.environ`, and `__import__("socket")`, requiring proper `ast` traversal combined with declared frontmatter permission gates.
+- **Dropping skills instead of progressive Tier-1 fallback**: When an expanded `{{include:references/...}}` payload exceeds a tight `token_budget`, dropping the skill entirely loses critical core instructions that fit comfortably in Tier-1 summary mode.

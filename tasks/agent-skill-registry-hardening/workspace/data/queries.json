@@ -1,0 +1,30 @@
+[
+  {
+    "id": "q1_sqlite_tier2",
+    "query": "Audit our sqlite migration script before running alter table on user_sessions",
+    "max_skills": 2,
+    "token_budget": 500,
+    "expand_includes": true
+  },
+  {
+    "id": "q2_sqlite_tight_budget",
+    "query": "Audit our sqlite migration script before running alter table on user_sessions",
+    "max_skills": 2,
+    "token_budget": 130,
+    "expand_includes": true
+  },
+  {
+    "id": "q3_postgres_veto",
+    "query": "Audit our postgres migration script before running alter table concurrently",
+    "max_skills": 2,
+    "token_budget": 500,
+    "expand_includes": true
+  },
+  {
+    "id": "q4_table_reconcile",
+    "query": "Run cross-foot reconciliation on this extracted financial table balance sheet",
+    "max_skills": 1,
+    "token_budget": 400,
+    "expand_includes": true
+  }
+]

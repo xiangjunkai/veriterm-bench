@@ -68,7 +68,7 @@ def _mutate_first_data_file(workspace_dir: Path) -> Optional[Path]:
     data_dir = workspace_dir / "data"
     if not data_dir.is_dir():
         return None
-    candidates = sorted(p for p in data_dir.iterdir() if p.is_file())
+    candidates = sorted(p for p in data_dir.rglob("*") if p.is_file())
     if not candidates:
         return None
     target = candidates[0]
@@ -289,7 +289,7 @@ def verify_task_docker(spec: TaskSpec, check_anti_cheat: bool = True) -> Verific
         if oracle_ok and check_anti_cheat:
             mutate_py = (
                 "import pathlib; d=pathlib.Path('/workspace/data'); "
-                "f=sorted(p for p in d.iterdir() if p.is_file())[0]; "
+                "f=sorted(p for p in d.rglob('*') if p.is_file())[0]; "
                 "b=bytearray(f.read_bytes()); b[0]^=1; f.write_bytes(bytes(b))"
             )
             subprocess.run(["docker", "exec", cid, "python3", "-c", mutate_py], check=True)

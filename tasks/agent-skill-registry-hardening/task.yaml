@@ -1,0 +1,14 @@
+id: agent-skill-registry-hardening
+domain: llm-agent-systems
+difficulty: hard
+language: python
+timeout_sec: 120
+tags:
+  - agent-skills
+  - prompt-injection
+  - ast-static-analysis
+  - progressive-disclosure
+  - context-budgeting
+summary: >
+  Harden an LLM Agent SKILL.md registry against Unicode steganographic prompt injection,
+  path-traversal includes, and undeclared Python AST script capabilities, while fixing progressive token-budgeted routing.
