@@ -1,0 +1,14 @@
+id: timeseries-wal-recovery
+domain: storage-systems
+difficulty: hard
+language: c
+timeout_sec: 180
+tags:
+  - binary-protocol
+  - crash-recovery
+  - crc32
+  - sqlite
+  - lww-tombstone
+summary: >
+  Fix binary framing, UTF-8 CRC32 calculation, torn-tail vs mid-segment corruption
+  detection, and out-of-order tombstone/upsert consistency in a C11 WAL compaction tool.
