@@ -1,0 +1,14 @@
+id: scanned-table-structure-recovery
+domain: document-ai
+difficulty: hard
+language: python
+timeout_sec: 180
+tags:
+  - table-structure-recognition
+  - deskew
+  - adaptive-thresholding
+  - spanning-cells
+  - ocr-alignment
+summary: >
+  Repair a scanned table structure recovery pipeline handling uneven illumination,
+  deskew coordinate alignment, broken ruling lines, rowspan/colspan merging, and baseline reading order.
