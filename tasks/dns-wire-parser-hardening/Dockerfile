@@ -1,6 +1,7 @@
 FROM ubuntu:24.04
 
 ENV DEBIAN_FRONTEND=noninteractive
+ENV ASAN_OPTIONS=detect_leaks=0
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
