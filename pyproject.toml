@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veriterm-bench"
+version = "0.1.0"
+description = "Verifiable terminal and Docker coding tasks with anti-tamper evaluation harness"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pytest>=7.4",
+    "PyYAML>=6.0",
+    "numpy>=1.24",
+    "scipy>=1.11",
+]
+
+[project.scripts]
+veriterm = "veriterm.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["veriterm*"]
