@@ -1,5 +1,7 @@
 # VeriTerm-Bench
 
+[![Verify Benchmark Suite](https://github.com/xiangjunkai/veriterm-bench/actions/workflows/verify-suite.yml/badge.svg)](https://github.com/xiangjunkai/veriterm-bench/actions/workflows/verify-suite.yml)
+
 VeriTerm-Bench is a suite of reproducible terminal and Docker coding tasks designed for evaluating autonomous coding agents and constructing verifiable reinforcement learning (RLVR) environments.
 
 Each task models a multi-defect engineering or scientific debugging scenario rather than an isolated single-function puzzle. Every task ships with an unambiguous natural-language specification (`instruction.md`), an isolated container build (`Dockerfile` + `.dockerignore`), an executable reference solution (`solution.sh`), and a stage-mounted verification suite (`tests/test_outputs.py`) hardened against reward hacking.
