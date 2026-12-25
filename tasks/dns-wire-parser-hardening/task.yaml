@@ -1,0 +1,14 @@
+id: dns-wire-parser-hardening
+domain: network-security
+difficulty: hard
+language: c
+timeout_sec: 180
+tags:
+  - rfc1035
+  - binary-parsing
+  - address-sanitizer
+  - compression-pointer-dos
+  - cache-poisoning
+summary: >
+  Harden a C11 passive DNS wire-format parser against RFC 1035 compression pointer
+  loops, truncated RDLENGTH heap over-reads under ASan/UBSan, and out-of-bailiwick glue poisoning.
