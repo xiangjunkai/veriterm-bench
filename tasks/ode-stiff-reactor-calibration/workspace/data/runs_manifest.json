@@ -1,0 +1,53 @@
+{
+  "noise_std": {
+    "conc_mol_l": 0.015,
+    "temp_c": 0.25
+  },
+  "runs": [
+    {
+      "file": "run_01.csv",
+      "initial_state": [
+        1.8,
+        0.0,
+        0.0,
+        62.0
+      ],
+      "operating": {
+        "flow_lpm": 60.0,
+        "c_a_in": 1.8,
+        "t_in_c": 62.0,
+        "t_jacket_c": 45.0
+      }
+    },
+    {
+      "file": "run_02.csv",
+      "initial_state": [
+        2.4,
+        0.05,
+        0.0,
+        75.0
+      ],
+      "operating": {
+        "flow_lpm": 90.0,
+        "c_a_in": 2.4,
+        "t_in_c": 75.0,
+        "t_jacket_c": 58.0
+      }
+    },
+    {
+      "file": "run_03.csv",
+      "initial_state": [
+        2.1,
+        0.1,
+        0.05,
+        86.0
+      ],
+      "operating": {
+        "flow_lpm": 45.0,
+        "c_a_in": 2.1,
+        "t_in_c": 82.0,
+        "t_jacket_c": 38.0
+      }
+    }
+  ]
+}

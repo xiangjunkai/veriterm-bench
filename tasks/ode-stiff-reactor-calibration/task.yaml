@@ -1,0 +1,14 @@
+id: ode-stiff-reactor-calibration
+domain: scientific-computing
+difficulty: hard
+language: python
+timeout_sec: 180
+tags:
+  - stiff-ode
+  - chemical-kinetics
+  - parameter-estimation
+  - scipy
+  - sensor-fault-filtering
+summary: >
+  Repair a stiff non-isothermal CSTR differential equation solver and weighted
+  nonlinear least-squares kinetic parameter calibration pipeline on noisy sensor logs.
