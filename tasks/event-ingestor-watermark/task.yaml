@@ -1,0 +1,14 @@
+id: event-ingestor-watermark
+domain: distributed-data-systems
+difficulty: medium-hard
+language: python
+timeout_sec: 120
+tags:
+  - asyncio
+  - concurrency-race
+  - event-time-watermark
+  - tumbling-windows
+  - deduplication
+summary: >
+  Eliminate an async check-then-act deduplication race, fix multi-partition event-time
+  watermark coordination, and repair bounded window eviction and linear quantile aggregation.
