@@ -1,0 +1,33 @@
+name: Verify Benchmark Suite
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify-tasks:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install harness dependencies
+        run: pip install -e .
+
+      - name: Run harness unit tests and static isolation audit
+        run: |
+          pytest -v tests/test_harness.py
+          veriterm audit
+
+      - name: Verify Base-Fail, Oracle-Pass, and Anti-Tamper inside isolated Docker containers
+        run: |
+          veriterm verify --backend docker --check-anti-cheat --json-out reports/ci_verification.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verification-report
+          path: reports/ci_verification.json
